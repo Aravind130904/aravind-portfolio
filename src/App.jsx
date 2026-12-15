@@ -13,7 +13,7 @@ const projects = [
     category: "Deep Learning",
     description:
       "Developed an X-ray fracture classification system using Xception and ResNet50 ensemble models. Implemented YOLOv8 localization and Grad-CAM visualizations.",
-    tech: ["Python", "TensorFlow", "CNN", "YOLOv8", "Flask"],
+    tech: ["Python", "TensorFlow", "CNN", "YOLOv8", "Flask","Machine Learning","Deep Learning"],
     github: "https://github.com/your-username"
   },
   {
