@@ -44,7 +44,7 @@ const projects = [
 
 const skills = [
   "Python", "HTML5", "CSS3", "JavaScript",
-  "React.js","Node.js","Express.js" ,"SQL", "MongoDB","Artificial Intelligence","Machine Learning",
+  "React.js","Node.js","Express.js" ,"Django","SQL", "MongoDB","Artificial Intelligence","Machine Learning",
   "Deep Learning", "NLP","Generative AI", "TensorFlow",
   "PyTorch", "OpenCV",  "Git & GitHub"
 ];
